@@ -1,4 +1,4 @@
-![ColdChain Sentinel Banner](docs/screenshots/banner.png)
+![ColdChain Sentinel Banner](./ColdChain%20Sentinel_%20Smarter%20Cold%20Logistics.png)
 
 # ColdChain Sentinel ❄️
 
